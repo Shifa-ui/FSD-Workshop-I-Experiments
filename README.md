@@ -14,8 +14,8 @@ ABES Engineering College, Ghaziabad
 | :--- | :--- | :--- |
 | 1 | Node.js Event-Driven Programming and Event Loop | Completed |
 | 2 | File CRUD Operations Using the Node.js `fs` Module | Completed |
-| 3 | Creating a Basic HTTP Server Using Node.js | Completed (pending screenshot & push) |
-| 4 | Building a Basic GraphQL API | Pending |
+| 3 | Creating a Basic HTTP Server Using Node.js | Completed |
+| 4 | Building a Basic GraphQL API | Completed (pending screenshot & push) |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | Pending |
 | 6 | Express Server Serving Multiple HTML Pages | Pending |
 | 7 | MongoDB Database and Collection Setup | Pending |
