@@ -17,8 +17,8 @@ ABES Engineering College, Ghaziabad
 | 3 | Creating a Basic HTTP Server Using Node.js | Completed |
 | 4 | Building a Basic GraphQL API | Completed |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | Completed |
-| 6 | Express Server Serving Multiple HTML Pages | Completed (pending screenshot & push) |
-| 7 | MongoDB Database and Collection Setup | Pending |
+| 6 | Express Server Serving Multiple HTML Pages | Completed |
+| 7 | MongoDB Database and Collection Setup | Completed (pending screenshot & push) |
 | 8 | MongoDB CRUD Operations Using `mongosh` | Pending |
 | 9 | Developing a REST API Using Express and MongoDB | Pending |
 | 10 | Version Control and GitHub Submission | Pending |
