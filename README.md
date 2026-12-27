@@ -12,8 +12,8 @@ ABES Engineering College, Ghaziabad
 
 | Exp. No. | Title | Status |
 | :--- | :--- | :--- |
-| 1 | Node.js Event-Driven Programming and Event Loop | Completed (pending screenshot & push) |
-| 2 | File CRUD Operations Using the Node.js `fs` Module | Pending |
+| 1 | Node.js Event-Driven Programming and Event Loop | Completed |
+| 2 | File CRUD Operations Using the Node.js `fs` Module | Completed (pending screenshot & push) |
 | 3 | Creating a Basic HTTP Server Using Node.js | Pending |
 | 4 | Building a Basic GraphQL API | Pending |
 | 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | Pending |
