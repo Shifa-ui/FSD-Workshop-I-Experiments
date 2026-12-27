@@ -20,7 +20,7 @@ ABES Engineering College, Ghaziabad
 | 6 | Express Server Serving Multiple HTML Pages | Completed |
 | 7 | MongoDB Database and Collection Setup | Completed |
 | 8 | MongoDB CRUD Operations Using `mongosh` | Completed |
-| 9 | Developing a REST API Using Express and MongoDB | Completed (pending screenshot & push) |
-| 10 | Version Control and GitHub Submission | Pending |
+| 9 | Developing a REST API Using Express and MongoDB | Completed |
+| 10 | Version Control and GitHub Submission | Completed (pending screenshot & push) |
 | 11 | Dockerizing a Node.js and MongoDB Application (Value Added) | Pending |
 | 12 | Student Management System Using MERN, Docker and Render (Value Added) | Pending |
