@@ -1,0 +1,26 @@
+# FSD-Workshop-I-Experiments
+
+Lab experiments for **FSD Workshop-I (Course Code: 25VA351)** — B.Tech (ECE), III Semester, Session 2026-27  
+ABES Engineering College, Ghaziabad
+
+## Folder Structure
+
+- `EXP1/` to `EXP12/` — Individual folder for each experiment
+- `OUTPUT/` — Screenshots of outputs for all experiments
+
+## Experiments Progress
+
+| Exp. No. | Title | Status |
+| :--- | :--- | :--- |
+| 1 | Node.js Event-Driven Programming and Event Loop | Completed (pending screenshot & push) |
+| 2 | File CRUD Operations Using the Node.js `fs` Module | Pending |
+| 3 | Creating a Basic HTTP Server Using Node.js | Pending |
+| 4 | Building a Basic GraphQL API | Pending |
+| 5 | Implementing GET, POST, PUT and DELETE Routes in Node.js | Pending |
+| 6 | Express Server Serving Multiple HTML Pages | Pending |
+| 7 | MongoDB Database and Collection Setup | Pending |
+| 8 | MongoDB CRUD Operations Using `mongosh` | Pending |
+| 9 | Developing a REST API Using Express and MongoDB | Pending |
+| 10 | Version Control and GitHub Submission | Pending |
+| 11 | Dockerizing a Node.js and MongoDB Application (Value Added) | Pending |
+| 12 | Student Management System Using MERN, Docker and Render (Value Added) | Pending |
